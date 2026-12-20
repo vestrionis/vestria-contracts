@@ -1,0 +1,26 @@
+{
+  "chain": "BNB Smart Chain",
+  "chainId": 56,
+  "deployedAt": "2026-12-19",
+  "contracts": {
+    "VestriaToken": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+    "VestriaAllocationVault": "0xC638c7C96b1126DA8bE51D2Aec4747c79CBD7Aa8",
+    "VestriaHubDeployer": "0x576B3f8007AfD32BfD9a11557F11DA13D05c700e",
+    "VestriaClarityAnchor": "0x68cB945aD2B39eD585dc49A61ff5dAb8b4092A7F",
+    "VestriaClarityBond": "0x0d4202EF01A913C29Ad3C2A513580245a29992de",
+    "VestriaFeeRouter": "0xE11a15B3cB705ddE484b0aee63ff8bA97Be860B8"
+  },
+  "market": {
+    "dex": "PancakeSwap V3",
+    "pair": "VRIA/USDC",
+    "feeTier": 2500,
+    "pool": "0xb4A73eaA187AEd27BeA4ac399b268618C3cB32C7"
+  },
+  "token": {
+    "name": "Vestria",
+    "symbol": "VRIA",
+    "decimals": 18,
+    "totalSupply": "1000000000",
+    "owner": null
+  }
+}
