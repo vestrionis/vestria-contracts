@@ -2,6 +2,8 @@
 
 Vestria (VRIA) is the utility token for **Proof of Clarity** on **BNB Smart Chain (BSC)**. This repository contains the Solidity source code of the six Vestria launch contracts deployed on BNB Smart Chain mainnet.
 
+**Vestrionis platform:** https://vestrionis.io/ — on-chain capital platform with Reserve, Vector and Stake strategies, the live Vestria Liquidity Vault and public automated security reviews: https://vestrionis.io/audits.html
+
 ## Technology Stack
 
 - **Blockchain**: BNB Smart Chain (BSC), EVM-compatible, Chain ID 56
